@@ -1,0 +1,33 @@
+# Build directory
+build/
+
+# CMake
+CMakeUserPresets.json
+CMakePresets.json
+
+# Object files
+*.o
+*.obj
+
+# Executable files
+*.exe
+*.out
+*.app
+
+# Library files
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+*.cmake
